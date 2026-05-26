@@ -1,0 +1,10 @@
+Teste_t = 
+VAR nX = COUNT(Tabela[X])
+VAR nY = COUNT(Tabela[Y])
+VAR VarX = VAR.S(Tabela[X])
+VAR VarY = VAR.S(Tabela[Y])
+
+VAR ErroPadrao = SQRT( DIVIDE(VarX, nX) + DIVIDE(VarY, nY) )
+
+RETURN
+DIVIDE([Média Y] - [Média X], ErroPadrao)

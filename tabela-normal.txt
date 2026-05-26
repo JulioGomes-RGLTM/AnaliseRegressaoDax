@@ -1,0 +1,1 @@
+Tabela Normal = LINEST(Tabela[Y],Tabela[X])

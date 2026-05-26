@@ -1,0 +1,1 @@
+Cor das faixas = IF(OR(SELECTEDVALUE('Tabela'[Y])<[Limite Inferior Grafico],SELECTEDVALUE('Tabela'[Y])>[Limite Superior Grafico]),"#FF0000","#00FF00")

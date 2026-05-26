@@ -1,0 +1,1 @@
+Desvio Padrão = CALCULATE(STDEV.P(Tabela[Y]),ALLSELECTED(Tabela))

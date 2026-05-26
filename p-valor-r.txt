@@ -1,0 +1,5 @@
+P_Valor_r = 
+VAR n = COUNTROWS(Tabela)
+VAR t = ABS(DIVIDE([Correlacao] * SQRT(n - 2), SQRT(1 - POWER([Correlacao], 2))))
+RETURN
+ROUND(2 * (1 - NORM.S.DIST(t, TRUE)),4)

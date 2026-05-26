@@ -1,0 +1,1 @@
+Equação da regressão = SELECTEDVALUE('Tabela Normal'[Intercept]) + SELECTEDVALUE('Tabela Normal'[Slope1])*SELECTEDVALUE(Tabela[X])

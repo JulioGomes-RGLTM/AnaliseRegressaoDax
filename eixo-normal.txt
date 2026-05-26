@@ -1,0 +1,1 @@
+Eixo Normal = GENERATESERIES([Limite Inferior Normal],[Limite Superior Normal],1)

@@ -1,0 +1,1 @@
+Curva Normal = NORM.DIST('Eixo Normal'[Value],[Média Y],[Desvio Padrão],FALSE())

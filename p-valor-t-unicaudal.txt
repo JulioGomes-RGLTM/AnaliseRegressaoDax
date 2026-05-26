@@ -1,0 +1,4 @@
+P_Valor_t_unicaudal = 
+-- NORM.S.DIST para Y<X
+-- 1 - NORM.S.DIST para Y>X
+ROUND(1 - NORM.S.DIST([Teste_t], TRUE), 4)

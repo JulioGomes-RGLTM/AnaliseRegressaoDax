@@ -1,0 +1,1 @@
+Limite Grafico = [Equação da regressão] ∓ 2*SELECTEDVALUE('Tabela Normal'[StandardError])

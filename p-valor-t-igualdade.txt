@@ -1,0 +1,4 @@
+P_Valor_t_igualdade = 
+VAR t = ABS([Teste_t])
+RETURN
+ROUND(2 * (1 - NORM.S.DIST(t, TRUE)), 4)

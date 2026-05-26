@@ -1,0 +1,8 @@
+Correlacao = 
+    DIVIDE(
+        SUMX(Tabela, (Tabela[X] - [Média X]) * (Tabela[Y] - [Média Y])),
+        SQRT(
+            SUMX(Tabela, POWER(Tabela[X] - [Média X], 2)) * 
+            SUMX(Tabela, POWER(Tabela[Y] - [Média Y], 2))
+        )
+    )
