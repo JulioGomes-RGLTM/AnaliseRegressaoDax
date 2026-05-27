@@ -1,0 +1,1 @@
+Media = CALCULATE(AVERAGE(Tabela[X|Y]),ALLSELECTED(Tabela))
